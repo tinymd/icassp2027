@@ -1,0 +1,10 @@
+dmpnn-stereo-recipe-do10-wd05-cdrop75 / bace / val
+  task[all       ] AUC 0.8431  AP 0.8014  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.8667  AP 0.5889  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8261  AP 0.8236  (1 scored, 0 skipped)
+
+dmpnn-stereo-recipe-do10-wd05-cdrop75 / bace / test
+  task[all       ] AUC 0.8859  AP 0.8451  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.8444  AP 0.6667  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8622  AP 0.8583  (1 scored, 0 skipped)
+  pair        acc 0.2000 [0.0000, 0.6000]  ties 0.000  gap 0.1273  (n=5, 5 pairs)

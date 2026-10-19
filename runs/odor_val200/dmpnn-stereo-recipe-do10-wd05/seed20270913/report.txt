@@ -1,0 +1,10 @@
+dmpnn-stereo-recipe-do10-wd05 / odor_val200 / val
+  task[all       ] AUC 0.8446  med 0.8381  AP 0.4596  J 0.3588  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8364  med 0.8484  AP 0.4908  J 0.3269  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8390  med 0.8461  AP 0.4493  J 0.3802  (32 scored, 0 skipped)
+
+dmpnn-stereo-recipe-do10-wd05 / odor_val200 / test
+  task[all       ] AUC 0.8496  med 0.8613  AP 0.4563  J 0.3724  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8444  med 0.8625  AP 0.4770  J 0.3322  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8232  med 0.8374  AP 0.4225  J 0.3992  (32 scored, 0 skipped)
+  pair        acc 0.4825 [0.4028, 0.5573]  ties 0.005  gap 0.2050  (n=200, 62 pairs)

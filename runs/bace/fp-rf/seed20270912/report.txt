@@ -1,0 +1,10 @@
+fp-rf / bace / val
+  task[all       ] AUC 0.8912  AP 0.8565  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9000  AP 0.6389  (1 scored, 0 skipped)
+  task[specified ] AUC 0.9017  AP 0.9003  (1 scored, 0 skipped)
+
+fp-rf / bace / test
+  task[all       ] AUC 0.9239  AP 0.8986  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9222  AP 0.8095  (1 scored, 0 skipped)
+  task[specified ] AUC 0.9086  AP 0.9063  (1 scored, 0 skipped)
+  pair        acc 0.8000 [0.4000, 1.0000]  ties 0.000  gap 0.0816  (n=5, 5 pairs)

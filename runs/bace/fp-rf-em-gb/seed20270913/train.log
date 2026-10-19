@@ -1,0 +1,33 @@
+  determinism: cudnn deterministic=True benchmark=False cublas=:4096:8 warn_only=True torch 2.4.0+cu124 cuda 12.4
+  cache: {'requested': 0, 'cached': 6893, 'failed': 0}
+[fp-rf-em-gb / bace] {'train': 1370, 'train_anchor': 292, 'train_ambiguous': 1078, 'val': 61, 'test': 82, 'diagnostic_groups': 7, 'diagnostic_molecules': 14, 'probe_masked': 0}  device=cuda:0
+  EM: 5262 candidate rows from 1370 molecules, 30 round(s), 2048 bits
+  round   1/30  tau    inf  dw        -  d         -  init 1/|Z| (mean |Z| 3.84)  val 0.9150  test 0.9318  12.8s
+  round   2/30  tau      6  dw 3.90e-02  d         -  em 0.0166  nll 0.0166  qmax 0.324  val 0.9177  test 0.9345  24.2s
+  round   3/30  tau   4.69  dw 1.34e-02  d -2.84e-03  em 0.0167  nll 0.0167  qmax 0.324  val 0.9150  test 0.9318  22.6s
+  round   4/30  tau   3.66  dw 1.61e-02  d -3.75e-03  em 0.0168  nll 0.0168  qmax 0.324  val 0.9156  test 0.9300  22.6s
+  round   5/30  tau   2.86  dw 2.05e-02  d  2.03e-02  em 0.0164  nll 0.0164  qmax 0.324  val 0.9123  test 0.9336  22.5s
+  round   6/30  tau   2.23  dw 2.82e-02  d -1.54e-02  em 0.0167  nll 0.0167  qmax 0.324  val 0.9177  test 0.9312  20.5s
+  round   7/30  tau   1.74  dw 3.64e-02  d  5.42e-03  em 0.0166  nll 0.0166  qmax 0.325  val 0.9199  test 0.9284  18.6s
+  round   8/30  tau   1.36  dw 4.95e-02  d  7.33e-03  em 0.0165  nll 0.0165  qmax 0.325  val 0.9177  test 0.9336  20.2s
+  round   9/30  tau   1.06  dw 6.40e-02  d  9.50e-03  em 0.0163  nll 0.0163  qmax 0.325  val 0.9177  test 0.9354  20.3s
+  round  10/30  tau      1  dw 3.99e-02  d  8.76e-03  em 0.0162  nll 0.0162  qmax 0.325  val 0.9177  test 0.9354  19.5s
+  round  11/30  tau      1  dw 1.88e-02  d -1.74e-03  em 0.0162  nll 0.0162  qmax 0.326  val 0.9156  test 0.9315  18.7s
+  round  12/30  tau      1  dw 9.89e-03  d -3.12e-03  em 0.0162  nll 0.0162  qmax 0.326  val 0.9188  test 0.9354  18.2s
+  stop: relative gain -3.12e-03 < em_rel_tol 1.00e-04 for 2 consecutive settled round(s), at round 12/30; this round is the model
+fp-rf-em-gb / bace / test
+  task[all       ] AUC 0.9354  AP 0.9117  (1 scored, 0 skipped)
+  task[achiral   ] AUC 1.0000  AP 1.0000  (1 scored, 0 skipped)
+  task[specified ] AUC 0.9120  AP 0.9124  (1 scored, 0 skipped)
+  pair        acc 1.0000 [1.0000, 1.0000]  ties 0.000  gap 0.1699  (n=5, 5 pairs)
+  gamma       mean nan sd nan  mixture 0.000  decided 0.000
+  q(z|m)      max 0.3017  H 1.3628 vs uniform 1.3628  KL 0.0000
+  saved -> /data2/mendy/icassp2027/runs/bace/fp-rf-em-gb/seed20270913
+
+=== fp-rf-em-gb / bace / seed 20270913: fp-rf-em-gb / bace / test
+  task[all       ] AUC 0.9354  AP 0.9117  (1 scored, 0 skipped)
+  task[achiral   ] AUC 1.0000  AP 1.0000  (1 scored, 0 skipped)
+  task[specified ] AUC 0.9120  AP 0.9124  (1 scored, 0 skipped)
+  pair        acc 1.0000 [1.0000, 1.0000]  ties 0.000  gap 0.1699  (n=5, 5 pairs)
+  gamma       mean nan sd nan  mixture 0.000  decided 0.000
+  q(z|m)      max 0.3017  H 1.3628 vs uniform 1.3628  KL 0.0000

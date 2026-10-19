@@ -1,0 +1,44 @@
+# Python and test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local agent, credentials, and editor settings
+.agents/
+.codex/
+.aws/
+.claude/
+.idea/
+.vscode/
+.DS_Store
+
+# Local environments and terminal output
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+nohup.out
+*.swp
+*.swo
+.ipynb_checkpoints/
+
+# Local-only tests and manuscript assets
+/tests/
+/paper/
+
+# Local development artifacts
+/audits/
+/archives/
+/reproduction/
+*.bak
+*.backup
+*.tmp
+
+# Regenerable feature stores
+/cache/features/
+

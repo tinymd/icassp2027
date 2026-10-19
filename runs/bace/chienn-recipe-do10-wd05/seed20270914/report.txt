@@ -1,0 +1,10 @@
+chienn-recipe-do10-wd05 / bace / val
+  task[all       ] AUC 0.8550  AP 0.7984  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.5000  AP 0.2730  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8817  AP 0.8580  (1 scored, 0 skipped)
+
+chienn-recipe-do10-wd05 / bace / test
+  task[all       ] AUC 0.9263  AP 0.9068  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.6889  AP 0.5214  (1 scored, 0 skipped)
+  task[specified ] AUC 0.9316  AP 0.9252  (1 scored, 0 skipped)
+  pair        acc 0.3000 [0.1000, 0.5000]  ties 0.600  gap 0.0002  (n=5, 5 pairs)

@@ -1,0 +1,10 @@
+molkg-recipe-do10-wd05 / bace / val
+  task[all       ] AUC 0.8615  AP 0.7719  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9000  AP 0.8333  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8261  AP 0.7729  (1 scored, 0 skipped)
+
+molkg-recipe-do10-wd05 / bace / test
+  task[all       ] AUC 0.8804  AP 0.8413  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.6667  AP 0.4983  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8768  AP 0.8653  (1 scored, 0 skipped)
+  pair        acc 0.6000 [0.3000, 0.9000]  ties 0.400  gap 0.3483  (n=5, 5 pairs)

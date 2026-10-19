@@ -1,0 +1,4 @@
+# Store model checkpoints and any explicitly added feature stores with Git LFS.
+# Result JSON, training logs, and reports remain ordinary text files.
+*.pt filter=lfs diff=lfs merge=lfs -text
+cache/features/*.pkl filter=lfs diff=lfs merge=lfs -text

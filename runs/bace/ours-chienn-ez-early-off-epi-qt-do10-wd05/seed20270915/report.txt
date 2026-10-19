@@ -1,0 +1,12 @@
+ours-chienn-ez-early-off-epi-qt-do10-wd05 / bace / val
+  task[all       ] AUC 0.8723  AP 0.8033  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.7667  AP 0.4444  (1 scored, 0 skipped)
+  task[specified ] AUC 0.9113  AP 0.9104  (1 scored, 0 skipped)
+
+ours-chienn-ez-early-off-epi-qt-do10-wd05 / bace / test
+  task[all       ] AUC 0.9100  AP 0.8177  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9778  AP 0.9167  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8768  AP 0.8148  (1 scored, 0 skipped)
+  pair        acc 0.8000 [0.4000, 1.0000]  ties 0.000  gap 0.0140  (n=5, 5 pairs)
+  gamma       mean 0.0000 sd 0.0000  mixture 0.000  decided 1.000
+  q(z|m)      max 0.3023  H 1.3628 vs uniform 1.3628  KL 0.0000

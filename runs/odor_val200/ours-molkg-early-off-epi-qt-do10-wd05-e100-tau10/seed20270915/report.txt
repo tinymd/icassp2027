@@ -1,0 +1,12 @@
+ours-molkg-early-off-epi-qt-do10-wd05-e100-tau10 / odor_val200 / val
+  task[all       ] AUC 0.8295  med 0.8322  AP 0.4058  J 0.3137  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8244  med 0.8456  AP 0.4397  J 0.2780  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8232  med 0.8262  AP 0.4072  J 0.3378  (32 scored, 0 skipped)
+
+ours-molkg-early-off-epi-qt-do10-wd05-e100-tau10 / odor_val200 / test
+  task[all       ] AUC 0.8372  med 0.8432  AP 0.4261  J 0.3281  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8242  med 0.8111  AP 0.4407  J 0.3190  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8252  med 0.8364  AP 0.3954  J 0.3342  (32 scored, 0 skipped)
+  pair        acc 0.5175 [0.4849, 0.5518]  ties 0.835  gap 0.0555  (n=200, 62 pairs)
+  gamma       mean 0.0000 sd 0.0000  mixture 0.000  decided 1.000
+  q(z|m)      max 0.4827  H 0.9721 vs uniform 1.0211  KL 0.0490

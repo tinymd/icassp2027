@@ -1,0 +1,12 @@
+ours-chienn-ez-early-off-epi-qt-do10-wd05-e100-tau10 / odor_val200 / val
+  task[all       ] AUC 0.8372  med 0.8463  AP 0.4516  J 0.3819  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8283  med 0.8336  AP 0.4936  J 0.3592  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8326  med 0.8395  AP 0.4136  J 0.3972  (32 scored, 0 skipped)
+
+ours-chienn-ez-early-off-epi-qt-do10-wd05-e100-tau10 / odor_val200 / test
+  task[all       ] AUC 0.8424  med 0.8463  AP 0.4501  J 0.3688  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8377  med 0.8377  AP 0.4680  J 0.3516  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8156  med 0.8357  AP 0.4101  J 0.3802  (32 scored, 0 skipped)
+  pair        acc 0.5275 [0.4554, 0.5978]  ties 0.005  gap 0.4066  (n=200, 62 pairs)
+  gamma       mean 0.0000 sd 0.0000  mixture 0.000  decided 1.000
+  q(z|m)      max 0.4323  H 1.0073 vs uniform 1.0211  KL 0.0138

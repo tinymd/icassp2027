@@ -1,0 +1,12 @@
+ours-dmpnn-bramp-early-off-epi-qt-do10-wd05-cdrop15 / bace / val
+  task[all       ] AUC 0.8615  AP 0.7491  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9000  AP 0.6389  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8400  AP 0.8197  (1 scored, 0 skipped)
+
+ours-dmpnn-bramp-early-off-epi-qt-do10-wd05-cdrop15 / bace / test
+  task[all       ] AUC 0.9010  AP 0.8579  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.8667  AP 0.6806  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8856  AP 0.8652  (1 scored, 0 skipped)
+  pair        acc 1.0000 [1.0000, 1.0000]  ties 0.000  gap 0.1680  (n=5, 5 pairs)
+  gamma       mean 0.0000 sd 0.0000  mixture 0.000  decided 1.000
+  q(z|m)      max 0.3140  H 1.3583 vs uniform 1.3628  KL 0.0045

@@ -1,0 +1,10 @@
+chienn-recipe-ez-do10-wd05-e100 / odor_val200 / val
+  task[all       ] AUC 0.8412  med 0.8576  AP 0.4380  J 0.3566  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8315  med 0.8566  AP 0.4746  J 0.3219  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8392  med 0.8489  AP 0.4291  J 0.3800  (32 scored, 0 skipped)
+
+chienn-recipe-ez-do10-wd05-e100 / odor_val200 / test
+  task[all       ] AUC 0.8404  med 0.8424  AP 0.4483  J 0.3573  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8361  med 0.8479  AP 0.4752  J 0.3522  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8104  med 0.8331  AP 0.3988  J 0.3607  (32 scored, 0 skipped)
+  pair        acc 0.4450 [0.3667, 0.5234]  ties 0.000  gap 0.1688  (n=200, 62 pairs)

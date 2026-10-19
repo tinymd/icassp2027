@@ -1,0 +1,70 @@
+{
+  "dataset": "bace",
+  "raw_file": "bace.csv",
+  "n_molecules": 1513,
+  "n_rows_in_csv": 1513,
+  "n_unparseable_dropped": 0,
+  "task_type": "binary",
+  "n_label_columns": 1,
+  "duplicates": {
+    "duplicate_molecules": 0,
+    "duplicates_label_consistent": 0,
+    "duplicates_label_contradicting": 0,
+    "rows_in_contradicting_duplicates": []
+  },
+  "label_balance": {
+    "n_binary_tasks": 1,
+    "pos_rate_min": 45.67,
+    "pos_rate_median": 45.67,
+    "pos_rate_max": 45.67
+  },
+  "stereo_class": {
+    "achiral": {
+      "count": 91,
+      "pct": 6.01
+    },
+    "specified": {
+      "count": 334,
+      "pct": 22.08
+    },
+    "unspecified": {
+      "count": 1088,
+      "pct": 71.91
+    }
+  },
+  "n_partially_specified": 66,
+  "n_ez_only": 6,
+  "stereoisomer_groups": {
+    "n_groups": 9,
+    "n_molecules": 18,
+    "groups_diff_label_strict": 7,
+    "groups_same_label_strict": 2,
+    "groups_diff_label_naive": 7,
+    "groups_same_label_naive": 2,
+    "groups_mixed_strict": 0,
+    "groups_no_comeasured_task": 0,
+    "pairs_diff_label_strict": 7,
+    "pairs_same_label_strict": 2,
+    "size_distribution": {
+      "2": 9
+    }
+  },
+  "candidate_index": {
+    "version": 3,
+    "path": "bace/index/candidates-v3.pkl",
+    "n_molecules": 1513,
+    "n_ambiguous": 1074,
+    "n_unambiguous": 439,
+    "n_resolved": 435,
+    "n_geometry_unverified": 0,
+    "total_forwards": 5405,
+    "mean_forwards": 3.572372769332452,
+    "mean_forwards_ambiguous": 4.623836126629422,
+    "n_subsampled": 154,
+    "pct_ambiguous_exact": 85.6610800744879,
+    "max_k": 12,
+    "n_with_invalid": 13,
+    "n_invalid_total": 59,
+    "forwards_saved": 59
+  }
+}

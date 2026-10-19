@@ -1,0 +1,12 @@
+ours-dmpnn-bramp-early-off-epi-qt-do10-wd05 / odor_val200 / val
+  task[all       ] AUC 0.8429  med 0.8455  AP 0.4692  J 0.3700  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8341  med 0.8425  AP 0.4901  J 0.3376  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8375  med 0.8547  AP 0.4555  J 0.3916  (32 scored, 0 skipped)
+
+ours-dmpnn-bramp-early-off-epi-qt-do10-wd05 / odor_val200 / test
+  task[all       ] AUC 0.8485  med 0.8540  AP 0.4674  J 0.3925  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8370  med 0.8526  AP 0.4682  J 0.3523  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8343  med 0.8478  AP 0.4309  J 0.4193  (32 scored, 0 skipped)
+  pair        acc 0.5050 [0.4359, 0.5752]  ties 0.000  gap 0.1647  (n=200, 62 pairs)
+  gamma       mean 0.0000 sd 0.0000  mixture 0.000  decided 1.000
+  q(z|m)      max 0.4138  H 1.0195 vs uniform 1.0221  KL 0.0026

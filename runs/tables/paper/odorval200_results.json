@@ -1,0 +1,500 @@
+{
+  "ChiENN": {
+    "base": {
+      "cell": "chienn-recipe-ez-do10-wd05-e100",
+      "seeds": [
+        20270912,
+        20270913,
+        20270914,
+        20270915,
+        20270916
+      ],
+      "rows": {
+        "20270912": {
+          "macro_auc": 0.848304876425148,
+          "macro_ap": 0.45174856779097816,
+          "jaccard": 0.3565381708238851,
+          "specified_jaccard": 0.37353291316526616,
+          "achiral_jaccard": 0.3310834906649885,
+          "pair_accuracy": 0.49,
+          "pair_ci_low": 0.42081391962725684,
+          "pair_ci_high": 0.5631578947368421,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8206005756458132,
+          "achiral_macro_auc": 0.847927139240331,
+          "split_version": 5
+        },
+        "20270913": {
+          "macro_auc": 0.8473345119973954,
+          "macro_ap": 0.4550377312124704,
+          "jaccard": 0.36675726781546886,
+          "specified_jaccard": 0.38639971139971135,
+          "achiral_jaccard": 0.3373368677333435,
+          "pair_accuracy": 0.55,
+          "pair_ci_low": 0.4873096446700508,
+          "pair_ci_high": 0.6146788990825688,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8283240475721749,
+          "achiral_macro_auc": 0.8441021628039564,
+          "split_version": 5
+        },
+        "20270914": {
+          "macro_auc": 0.8404148124845985,
+          "macro_ap": 0.44825819882130924,
+          "jaccard": 0.35728772990677754,
+          "specified_jaccard": 0.3606640989729225,
+          "achiral_jaccard": 0.3522306132438291,
+          "pair_accuracy": 0.445,
+          "pair_ci_low": 0.3666623036649214,
+          "pair_ci_high": 0.5233693790673777,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8104197166714082,
+          "achiral_macro_auc": 0.8360618986560566,
+          "split_version": 5
+        },
+        "20270915": {
+          "macro_auc": 0.8366168463826119,
+          "macro_ap": 0.4389453314022572,
+          "jaccard": 0.33454480557655164,
+          "specified_jaccard": 0.35584150326797387,
+          "achiral_jaccard": 0.30264666806517027,
+          "pair_accuracy": 0.51,
+          "pair_ci_low": 0.4365319536639333,
+          "pair_ci_high": 0.588548937182741,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8136505731041233,
+          "achiral_macro_auc": 0.8285750572212591,
+          "split_version": 5
+        },
+        "20270916": {
+          "macro_auc": 0.8416132513395633,
+          "macro_ap": 0.4637332865395615,
+          "jaccard": 0.3573164245121917,
+          "specified_jaccard": 0.3668265639589169,
+          "achiral_jaccard": 0.34307216278581915,
+          "pair_accuracy": 0.49,
+          "pair_ci_low": 0.41535714285714287,
+          "pair_ci_high": 0.569377990430622,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8219437778952491,
+          "achiral_macro_auc": 0.8352106572099937,
+          "split_version": 5
+        }
+      }
+    },
+    "ours": {
+      "cell": "ours-chienn-ez-early-off-epi-qt-do10-wd05-e100-tau10",
+      "seeds": [
+        20270912,
+        20270913,
+        20270914,
+        20270915,
+        20270916
+      ],
+      "rows": {
+        "20270912": {
+          "macro_auc": 0.8455844278017042,
+          "macro_ap": 0.4363150821870315,
+          "jaccard": 0.3604366924472745,
+          "specified_jaccard": 0.37058144469909177,
+          "achiral_jaccard": 0.34524190933882565,
+          "pair_accuracy": 0.515,
+          "pair_ci_low": 0.43749273255813953,
+          "pair_ci_high": 0.5931452721275425,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8182510733850432,
+          "achiral_macro_auc": 0.8371779491837232,
+          "split_version": 5
+        },
+        "20270913": {
+          "macro_auc": 0.8387081940454169,
+          "macro_ap": 0.4422405583472072,
+          "jaccard": 0.35887948520223656,
+          "specified_jaccard": 0.36604108309990663,
+          "achiral_jaccard": 0.3481528628004399,
+          "pair_accuracy": 0.57,
+          "pair_ci_low": 0.49753570809713593,
+          "pair_ci_high": 0.6395993215772127,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8137216262731334,
+          "achiral_macro_auc": 0.8358547922951226,
+          "split_version": 5
+        },
+        "20270914": {
+          "macro_auc": 0.8450427881425601,
+          "macro_ap": 0.4499082740995497,
+          "jaccard": 0.36208042887937064,
+          "specified_jaccard": 0.3557948179271708,
+          "achiral_jaccard": 0.37149500034962596,
+          "pair_accuracy": 0.505,
+          "pair_ci_low": 0.43414634146341463,
+          "pair_ci_high": 0.5765353363567649,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8137888564169169,
+          "achiral_macro_auc": 0.8455935322609022,
+          "split_version": 5
+        },
+        "20270915": {
+          "macro_auc": 0.8478402938637363,
+          "macro_ap": 0.44215868038473866,
+          "jaccard": 0.36149953808683966,
+          "specified_jaccard": 0.37042717086834737,
+          "achiral_jaccard": 0.3481277533039648,
+          "pair_accuracy": 0.505,
+          "pair_ci_low": 0.427859366270253,
+          "pair_ci_high": 0.5796548672566372,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8400859550943431,
+          "achiral_macro_auc": 0.8331352615803158,
+          "split_version": 5
+        },
+        "20270916": {
+          "macro_auc": 0.8423607553470288,
+          "macro_ap": 0.4501245682217403,
+          "jaccard": 0.3687739704935472,
+          "specified_jaccard": 0.38023342670401494,
+          "achiral_jaccard": 0.35161002727082025,
+          "pair_accuracy": 0.5275,
+          "pair_ci_low": 0.45544438246641566,
+          "pair_ci_high": 0.5978405411655874,
+          "pair_tie_frac": 0.005,
+          "specified_macro_auc": 0.8155745663263971,
+          "achiral_macro_auc": 0.8376536814705233,
+          "split_version": 5
+        }
+      }
+    }
+  },
+  "D-MPNN": {
+    "base": {
+      "cell": "dmpnn-stereo-recipe-do10-wd05",
+      "seeds": [
+        20270912,
+        20270913,
+        20270914,
+        20270915,
+        20270916
+      ],
+      "rows": {
+        "20270912": {
+          "macro_auc": 0.8496341613156226,
+          "macro_ap": 0.4612769277522777,
+          "jaccard": 0.3582213543853755,
+          "specified_jaccard": 0.3752532679738562,
+          "achiral_jaccard": 0.33271099923082303,
+          "pair_accuracy": 0.515,
+          "pair_ci_low": 0.44615196078431374,
+          "pair_ci_high": 0.5873083131557708,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8201869616522363,
+          "achiral_macro_auc": 0.8476964034764582,
+          "split_version": 5
+        },
+        "20270913": {
+          "macro_auc": 0.8503646906443678,
+          "macro_ap": 0.45743287160986856,
+          "jaccard": 0.3730627642003303,
+          "specified_jaccard": 0.400343137254902,
+          "achiral_jaccard": 0.3322022935459059,
+          "pair_accuracy": 0.4825,
+          "pair_ci_low": 0.4027561802232855,
+          "pair_ci_high": 0.5572968749999999,
+          "pair_tie_frac": 0.005,
+          "specified_macro_auc": 0.8244442954795288,
+          "achiral_macro_auc": 0.8443974127435359,
+          "split_version": 5
+        },
+        "20270914": {
+          "macro_auc": 0.8511288409047311,
+          "macro_ap": 0.45345175120103487,
+          "jaccard": 0.3605050250552896,
+          "specified_jaccard": 0.3899906629318394,
+          "achiral_jaccard": 0.3163415145794,
+          "pair_accuracy": 0.505,
+          "pair_ci_low": 0.432576954588015,
+          "pair_ci_high": 0.5781326593137255,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8293943623602338,
+          "achiral_macro_auc": 0.8459430346436542,
+          "split_version": 5
+        },
+        "20270915": {
+          "macro_auc": 0.8535961943292916,
+          "macro_ap": 0.4632140815168095,
+          "jaccard": 0.35813807004283194,
+          "specified_jaccard": 0.3814729225023343,
+          "achiral_jaccard": 0.3231871897070135,
+          "pair_accuracy": 0.495,
+          "pair_ci_low": 0.41899075726110735,
+          "pair_ci_high": 0.5714463397299216,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8307032903064137,
+          "achiral_macro_auc": 0.8485868898981674,
+          "split_version": 5
+        },
+        "20270916": {
+          "macro_auc": 0.8471708154616182,
+          "macro_ap": 0.46296637654586525,
+          "jaccard": 0.35630021555947483,
+          "specified_jaccard": 0.3739705882352941,
+          "achiral_jaccard": 0.3298335780714635,
+          "pair_accuracy": 0.45,
+          "pair_ci_low": 0.36839419978517723,
+          "pair_ci_high": 0.5315327169274537,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8255016600142971,
+          "achiral_macro_auc": 0.8388677900273136,
+          "split_version": 5
+        }
+      }
+    },
+    "ours": {
+      "cell": "ours-dmpnn-bramp-early-off-epi-qt-do10-wd05",
+      "seeds": [
+        20270912,
+        20270913,
+        20270914,
+        20270915,
+        20270916
+      ],
+      "rows": {
+        "20270912": {
+          "macro_auc": 0.8536886594139742,
+          "macro_ap": 0.469814464691024,
+          "jaccard": 0.38095110846433594,
+          "specified_jaccard": 0.4039180672268908,
+          "achiral_jaccard": 0.3465512583353993,
+          "pair_accuracy": 0.5225,
+          "pair_ci_low": 0.4493302166681651,
+          "pair_ci_high": 0.5970926266071896,
+          "pair_tie_frac": 0.005,
+          "specified_macro_auc": 0.8367345489941092,
+          "achiral_macro_auc": 0.843640355374842,
+          "split_version": 5
+        },
+        "20270913": {
+          "macro_auc": 0.852107961129521,
+          "macro_ap": 0.4632305151777232,
+          "jaccard": 0.3771639931692842,
+          "specified_jaccard": 0.40010387488328664,
+          "achiral_jaccard": 0.34280469897209986,
+          "pair_accuracy": 0.51,
+          "pair_ci_low": 0.43808035714285715,
+          "pair_ci_high": 0.5812868119511672,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8355316840048633,
+          "achiral_macro_auc": 0.8446987961649035,
+          "split_version": 5
+        },
+        "20270914": {
+          "macro_auc": 0.8478153357959441,
+          "macro_ap": 0.46430417943688673,
+          "jaccard": 0.38432994597015757,
+          "specified_jaccard": 0.41784080298786186,
+          "achiral_jaccard": 0.3341374729039927,
+          "pair_accuracy": 0.53,
+          "pair_ci_low": 0.4549988738738739,
+          "pair_ci_high": 0.6028090217442352,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8309519539363603,
+          "achiral_macro_auc": 0.8373752087167327,
+          "split_version": 5
+        },
+        "20270915": {
+          "macro_auc": 0.8495241225330386,
+          "macro_ap": 0.4640740598035443,
+          "jaccard": 0.38706865836495463,
+          "specified_jaccard": 0.4046942110177404,
+          "achiral_jaccard": 0.36066915218897594,
+          "pair_accuracy": 0.48,
+          "pair_ci_low": 0.41242792241831205,
+          "pair_ci_high": 0.5478891241479033,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.837224876928369,
+          "achiral_macro_auc": 0.838565101919229,
+          "split_version": 5
+        },
+        "20270916": {
+          "macro_auc": 0.8491776790985804,
+          "macro_ap": 0.4684269643095179,
+          "jaccard": 0.39319307970101625,
+          "specified_jaccard": 0.42050536881419237,
+          "achiral_jaccard": 0.3522848052583735,
+          "pair_accuracy": 0.505,
+          "pair_ci_low": 0.4358695652173913,
+          "pair_ci_high": 0.5752309518670408,
+          "pair_tie_frac": 0.0,
+          "specified_macro_auc": 0.8354499574779678,
+          "achiral_macro_auc": 0.8369799410103724,
+          "split_version": 5
+        }
+      }
+    }
+  },
+  "MolKGNN": {
+    "base": {
+      "cell": "molkg-recipe-do10-wd05-e100",
+      "seeds": [
+        20270912,
+        20270913,
+        20270914,
+        20270915,
+        20270916
+      ],
+      "rows": {
+        "20270912": {
+          "macro_auc": 0.8377023101112281,
+          "macro_ap": 0.4286659640201065,
+          "jaccard": 0.33140519582318523,
+          "specified_jaccard": 0.34874416433239963,
+          "achiral_jaccard": 0.3054349346199567,
+          "pair_accuracy": 0.4975,
+          "pair_ci_low": 0.47042678058128395,
+          "pair_ci_high": 0.5284974093264249,
+          "pair_tie_frac": 0.835,
+          "specified_macro_auc": 0.830110767551181,
+          "achiral_macro_auc": 0.8183615986668874,
+          "split_version": 5
+        },
+        "20270913": {
+          "macro_auc": 0.8376050797228896,
+          "macro_ap": 0.42353230411927695,
+          "jaccard": 0.3155370790291425,
+          "specified_jaccard": 0.33006419234360407,
+          "achiral_jaccard": 0.2937784071043983,
+          "pair_accuracy": 0.495,
+          "pair_ci_low": 0.4682917150600078,
+          "pair_ci_high": 0.5214285714285715,
+          "pair_tie_frac": 0.84,
+          "specified_macro_auc": 0.8270644756292684,
+          "achiral_macro_auc": 0.8203816986112443,
+          "split_version": 5
+        },
+        "20270914": {
+          "macro_auc": 0.8392461065847192,
+          "macro_ap": 0.43025324301654955,
+          "jaccard": 0.3375605386187397,
+          "specified_jaccard": 0.35401027077497665,
+          "achiral_jaccard": 0.31292217327459615,
+          "pair_accuracy": 0.5125,
+          "pair_ci_low": 0.475952743902439,
+          "pair_ci_high": 0.5539248807631161,
+          "pair_tie_frac": 0.835,
+          "specified_macro_auc": 0.8280825753429105,
+          "achiral_macro_auc": 0.8224302191553033,
+          "split_version": 5
+        },
+        "20270915": {
+          "macro_auc": 0.8373408223037473,
+          "macro_ap": 0.4301111393888404,
+          "jaccard": 0.3255263010554016,
+          "specified_jaccard": 0.33938375350140054,
+          "achiral_jaccard": 0.30477064540941196,
+          "pair_accuracy": 0.5075,
+          "pair_ci_low": 0.4713504172120419,
+          "pair_ci_high": 0.5434810479375697,
+          "pair_tie_frac": 0.835,
+          "specified_macro_auc": 0.8275195955952942,
+          "achiral_macro_auc": 0.8206138289157345,
+          "split_version": 5
+        },
+        "20270916": {
+          "macro_auc": 0.8372440438844423,
+          "macro_ap": 0.4307885032880381,
+          "jaccard": 0.33463158926121883,
+          "specified_jaccard": 0.3520168067226891,
+          "achiral_jaccard": 0.3085920564995455,
+          "pair_accuracy": 0.5075,
+          "pair_ci_low": 0.48204896907216493,
+          "pair_ci_high": 0.5318655950752393,
+          "pair_tie_frac": 0.835,
+          "specified_macro_auc": 0.8263880226846966,
+          "achiral_macro_auc": 0.8202091265787312,
+          "split_version": 5
+        }
+      }
+    },
+    "ours": {
+      "cell": "ours-molkg-early-off-epi-qt-do10-wd05-e100-tau10",
+      "seeds": [
+        20270912,
+        20270913,
+        20270914,
+        20270915,
+        20270916
+      ],
+      "rows": {
+        "20270912": {
+          "macro_auc": 0.8373552309754482,
+          "macro_ap": 0.4251774097275488,
+          "jaccard": 0.33609641387419165,
+          "specified_jaccard": 0.34770191409897294,
+          "achiral_jaccard": 0.3187137263128452,
+          "pair_accuracy": 0.5075,
+          "pair_ci_low": 0.4769212962962963,
+          "pair_ci_high": 0.537954400510204,
+          "pair_tie_frac": 0.835,
+          "specified_macro_auc": 0.8276897656298818,
+          "achiral_macro_auc": 0.8191775864535943,
+          "split_version": 5
+        },
+        "20270913": {
+          "macro_auc": 0.8399028278786218,
+          "macro_ap": 0.42897326834776284,
+          "jaccard": 0.3347869600515103,
+          "specified_jaccard": 0.35063958916900095,
+          "achiral_jaccard": 0.31104293406055517,
+          "pair_accuracy": 0.5325,
+          "pair_ci_low": 0.49756067670970827,
+          "pair_ci_high": 0.572728339735382,
+          "pair_tie_frac": 0.835,
+          "specified_macro_auc": 0.830469502550292,
+          "achiral_macro_auc": 0.8223185847449341,
+          "split_version": 5
+        },
+        "20270914": {
+          "macro_auc": 0.8399367819063601,
+          "macro_ap": 0.4295028380548179,
+          "jaccard": 0.33611531032165953,
+          "specified_jaccard": 0.3487640056022409,
+          "achiral_jaccard": 0.31717012796307953,
+          "pair_accuracy": 0.4925,
+          "pair_ci_low": 0.4625,
+          "pair_ci_high": 0.5199029850746268,
+          "pair_tie_frac": 0.835,
+          "specified_macro_auc": 0.8335651247581536,
+          "achiral_macro_auc": 0.8226522065146992,
+          "split_version": 5
+        },
+        "20270915": {
+          "macro_auc": 0.8371940864143445,
+          "macro_ap": 0.42616270763927894,
+          "jaccard": 0.3281116150163769,
+          "specified_jaccard": 0.3342180205415499,
+          "achiral_jaccard": 0.31896545696105166,
+          "pair_accuracy": 0.5175,
+          "pair_ci_low": 0.48492079687778994,
+          "pair_ci_high": 0.5518062617072518,
+          "pair_tie_frac": 0.835,
+          "specified_macro_auc": 0.8251509655254347,
+          "achiral_macro_auc": 0.8241740510691138,
+          "split_version": 5
+        },
+        "20270916": {
+          "macro_auc": 0.8391353702036194,
+          "macro_ap": 0.4248819742460695,
+          "jaccard": 0.35250062988158226,
+          "specified_jaccard": 0.37417366946778713,
+          "achiral_jaccard": 0.3200388084749318,
+          "pair_accuracy": 0.5225,
+          "pair_ci_low": 0.4949993718592965,
+          "pair_ci_high": 0.5510204081632653,
+          "pair_tie_frac": 0.835,
+          "specified_macro_auc": 0.830158461633207,
+          "achiral_macro_auc": 0.8228821106111952,
+          "split_version": 5
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+molkg-recipe-do10-wd05-e100 / odor_val200 / val
+  task[all       ] AUC 0.8294  med 0.8227  AP 0.3976  J 0.3085  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8227  med 0.8394  AP 0.4336  J 0.2897  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8209  med 0.8193  AP 0.3807  J 0.3213  (32 scored, 0 skipped)
+
+molkg-recipe-do10-wd05-e100 / odor_val200 / test
+  task[all       ] AUC 0.8377  med 0.8478  AP 0.4287  J 0.3314  (32 scored, 0 skipped)
+  task[achiral   ] AUC 0.8184  med 0.8233  AP 0.4376  J 0.3054  (32 scored, 0 skipped)
+  task[specified ] AUC 0.8301  med 0.8540  AP 0.4060  J 0.3487  (32 scored, 0 skipped)
+  pair        acc 0.4975 [0.4704, 0.5285]  ties 0.835  gap 0.0625  (n=200, 62 pairs)

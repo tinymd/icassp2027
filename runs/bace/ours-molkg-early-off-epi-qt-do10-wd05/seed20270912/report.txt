@@ -1,0 +1,12 @@
+ours-molkg-early-off-epi-qt-do10-wd05 / bace / val
+  task[all       ] AUC 0.8517  AP 0.7808  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9000  AP 0.7556  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8243  AP 0.7938  (1 scored, 0 skipped)
+
+ours-molkg-early-off-epi-qt-do10-wd05 / bace / test
+  task[all       ] AUC 0.8816  AP 0.8281  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.7111  AP 0.5195  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8739  AP 0.8490  (1 scored, 0 skipped)
+  pair        acc 0.6000 [0.3000, 0.9000]  ties 0.400  gap 0.5652  (n=5, 5 pairs)
+  gamma       mean 0.0000 sd 0.0000  mixture 0.000  decided 1.000
+  q(z|m)      max 0.3201  H 1.3580 vs uniform 1.3628  KL 0.0048

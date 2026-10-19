@@ -1,0 +1,58 @@
+  determinism: cudnn deterministic=True benchmark=False cublas=:4096:8 warn_only=True torch 2.4.0+cu124 cuda 12.4
+  cache: {'requested': 0, 'cached': 21218, 'failed': 0}
+[ours-molkg-early-off-epi-qt-do10-wd05 / bace] {'train': 1370, 'train_anchor': 292, 'train_ambiguous': 1078, 'val': 61, 'test': 82, 'diagnostic_groups': 7, 'diagnostic_molecules': 14, 'probe_masked': 0}  device=cuda:3
+  posterior off: q_t = 1/|Z| for epochs 0..5, 5 -> 1.0 -> 1, anneal from epoch 6 over the remaining 54
+  selectable from epoch 20 of 60, q_tau settles at 20 (off -> 1.0 -> 1.0), lr 0.001 -> 0.0001 over 60 epochs (cosine)
+  epoch   0  loss 0.7017  nll 0.7017  gamma 0.000  val 0.3939  ap 0.3974  |d| 30.000  lam  1.000  decided 1.000  qtau    inf  qmax 0.302/0.309  lr 1.00e-03  (25.8s)
+  epoch   1  loss 0.6985  nll 0.6985  gamma 0.000  val 0.4784  ap 0.4420  |d| 30.000  lam  1.000  decided 1.000  qtau    inf  qmax 0.302/0.308  lr 9.99e-04  (26.1s)
+  epoch   2  loss 0.6627  nll 0.6627  gamma 0.000  val 0.4881  ap 0.4312  |d| 30.000  lam  1.000  decided 1.000  qtau    inf  qmax 0.302/0.308  lr 9.97e-04  (26.4s)
+  epoch   3  loss 0.6519  nll 0.6519  gamma 0.000  val 0.6017  ap 0.5224  |d| 30.000  lam  1.000  decided 1.000  qtau    inf  qmax 0.301/0.310  lr 9.94e-04  (27.0s)
+  epoch   4  loss 0.6414  nll 0.6414  gamma 0.000  val 0.7262  ap 0.7004  |d| 30.000  lam  1.000  decided 1.000  qtau    inf  qmax 0.302/0.311  lr 9.90e-04  (26.3s)
+  epoch   5  loss 0.6224  nll 0.6224  gamma 0.000  val 0.6667  ap 0.6055  |d| 30.000  lam  1.000  decided 1.000  qtau    inf  qmax 0.303/0.312  lr 9.84e-04  (27.3s)
+  epoch   6  loss 0.5839  nll 0.5839  gamma 0.000  val 0.7424  ap 0.6872  |d| 30.000  lam  1.000  decided 1.000  qtau  5.000  qmax 0.305/0.314  lr 9.77e-04  (26.3s)
+  epoch   7  loss 0.5652  nll 0.5652  gamma 0.000  val 0.7121  ap 0.6131  |d| 30.000  lam  1.000  decided 1.000  qtau  4.438  qmax 0.305/0.315  lr 9.69e-04  (27.4s)
+  epoch   8  loss 0.5694  nll 0.5694  gamma 0.000  val 0.7652  ap 0.6574  |d| 30.000  lam  1.000  decided 1.000  qtau  3.939  qmax 0.305/0.316  lr 9.60e-04  (28.2s)
+  epoch   9  loss 0.5645  nll 0.5645  gamma 0.000  val 0.8052  ap 0.7092  |d| 30.000  lam  1.000  decided 1.000  qtau  3.497  qmax 0.307/0.318  lr 9.49e-04  (27.8s)
+  epoch  10  loss 0.5080  nll 0.5080  gamma 0.000  val 0.8041  ap 0.6898  |d| 30.000  lam  1.000  decided 1.000  qtau  3.104  qmax 0.308/0.319  lr 9.38e-04  (27.9s)
+  epoch  11  loss 0.5021  nll 0.5021  gamma 0.000  val 0.7922  ap 0.6883  |d| 30.000  lam  1.000  decided 1.000  qtau  2.755  qmax 0.307/0.319  lr 9.25e-04  (28.0s)
+  epoch  12  loss 0.4939  nll 0.4939  gamma 0.000  val 0.8680  ap 0.8041  |d| 30.000  lam  1.000  decided 1.000  qtau  2.445  qmax 0.308/0.319  lr 9.11e-04  (27.9s)
+  epoch  13  loss 0.4910  nll 0.4910  gamma 0.000  val 0.8290  ap 0.7386  |d| 30.000  lam  1.000  decided 1.000  qtau  2.170  qmax 0.311/0.322  lr 8.96e-04  (27.9s)
+  epoch  14  loss 0.4597  nll 0.4597  gamma 0.000  val 0.8615  ap 0.7657  |d| 30.000  lam  1.000  decided 1.000  qtau  1.926  qmax 0.312/0.322  lr 8.81e-04  (28.0s)
+  epoch  15  loss 0.4659  nll 0.4659  gamma 0.000  val 0.8626  ap 0.7749  |d| 30.000  lam  1.000  decided 1.000  qtau  1.710  qmax 0.314/0.322  lr 8.64e-04  (27.9s)
+  epoch  16  loss 0.4582  nll 0.4582  gamma 0.000  val 0.8193  ap 0.6936  |d| 30.000  lam  1.000  decided 1.000  qtau  1.518  qmax 0.316/0.323  lr 8.46e-04  (28.0s)
+  epoch  17  loss 0.4526  nll 0.4526  gamma 0.000  val 0.8279  ap 0.7310  |d| 30.000  lam  1.000  decided 1.000  qtau  1.347  qmax 0.317/0.323  lr 8.28e-04  (28.0s)
+  epoch  18  loss 0.4308  nll 0.4308  gamma 0.000  val 0.8745  ap 0.7998  |d| 30.000  lam  1.000  decided 1.000  qtau  1.196  qmax 0.320/0.324  lr 8.09e-04  (27.9s)
+  epoch  19  loss 0.4477  nll 0.4477  gamma 0.000  val 0.8690  ap 0.7918  |d| 30.000  lam  1.000  decided 1.000  qtau  1.061  qmax 0.325/0.326  lr 7.89e-04  *  (28.0s)
+  epoch  20  loss 0.4496  nll 0.4496  gamma 0.000  val 0.8528  ap 0.7362  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.326/0.326  lr 7.68e-04  *  (28.0s)
+  epoch  21  loss 0.4061  nll 0.4061  gamma 0.000  val 0.8496  ap 0.7243  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.325/0.325  lr 7.47e-04  (27.9s)
+  epoch  22  loss 0.4132  nll 0.4132  gamma 0.000  val 0.8355  ap 0.7569  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.328/0.328  lr 7.25e-04  (28.0s)
+  epoch  23  loss 0.3948  nll 0.3948  gamma 0.000  val 0.8626  ap 0.8034  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.328/0.328  lr 7.03e-04  *  (28.0s)
+  epoch  24  loss 0.4055  nll 0.4055  gamma 0.000  val 0.8279  ap 0.7456  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.330/0.330  lr 6.80e-04  (27.9s)
+  epoch  25  loss 0.4042  nll 0.4042  gamma 0.000  val 0.8236  ap 0.7257  |d| 29.999  lam  1.000  decided 1.000  qtau  1.000  qmax 0.331/0.331  lr 6.57e-04  (28.1s)
+  epoch  26  loss 0.3949  nll 0.3949  gamma 0.000  val 0.8323  ap 0.7695  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.332/0.332  lr 6.33e-04  (28.0s)
+  epoch  27  loss 0.3821  nll 0.3821  gamma 0.000  val 0.8409  ap 0.7485  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.330/0.330  lr 6.10e-04  (27.9s)
+  epoch  28  loss 0.3685  nll 0.3685  gamma 0.000  val 0.8084  ap 0.7086  |d| 29.999  lam  1.000  decided 1.000  qtau  1.000  qmax 0.332/0.332  lr 5.86e-04  (28.0s)
+  epoch  29  loss 0.3699  nll 0.3699  gamma 0.000  val 0.8095  ap 0.6819  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.331/0.331  lr 5.62e-04  (27.9s)
+  epoch  30  loss 0.3706  nll 0.3706  gamma 0.000  val 0.7814  ap 0.6871  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.332/0.332  lr 5.38e-04  (27.9s)
+  epoch  31  loss 0.3713  nll 0.3713  gamma 0.000  val 0.7846  ap 0.6800  |d| 29.999  lam  1.000  decided 1.000  qtau  1.000  qmax 0.334/0.334  lr 5.14e-04  (28.1s)
+  epoch  32  loss 0.3945  nll 0.3945  gamma 0.000  val 0.8312  ap 0.7540  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.336/0.336  lr 4.90e-04  (27.9s)
+  epoch  33  loss 0.3706  nll 0.3706  gamma 0.000  val 0.8149  ap 0.7123  |d| 29.999  lam  1.000  decided 1.000  qtau  1.000  qmax 0.336/0.336  lr 4.67e-04  (27.7s)
+  epoch  34  loss 0.3621  nll 0.3621  gamma 0.000  val 0.8225  ap 0.7238  |d| 30.000  lam  1.000  decided 1.000  qtau  1.000  qmax 0.337/0.337  lr 4.43e-04  (28.0s)
+  epoch  35  loss 0.3565  nll 0.3565  gamma 0.000  val 0.8333  ap 0.7449  |d| 29.999  lam  1.000  decided 1.000  qtau  1.000  qmax 0.334/0.334  lr 4.20e-04  (27.9s)
+  early stop at 35 (best 23, val 0.8626)
+ours-molkg-early-off-epi-qt-do10-wd05 / bace / test
+  task[all       ] AUC 0.8949  AP 0.8453  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.6889  AP 0.5074  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8915  AP 0.8666  (1 scored, 0 skipped)
+  pair        acc 0.6000 [0.3000, 0.9000]  ties 0.400  gap 0.4822  (n=5, 5 pairs)
+  gamma       mean 0.0000 sd 0.0000  mixture 0.000  decided 1.000
+  q(z|m)      max 0.3280  H 1.3526 vs uniform 1.3628  KL 0.0102
+  saved -> /data2/mendy/icassp2027/runs/bace/ours-molkg-early-off-epi-qt-do10-wd05/seed20270916
+
+=== ours-molkg-early-off-epi-qt-do10-wd05 / bace / seed 20270916: ours-molkg-early-off-epi-qt-do10-wd05 / bace / test
+  task[all       ] AUC 0.8949  AP 0.8453  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.6889  AP 0.5074  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8915  AP 0.8666  (1 scored, 0 skipped)
+  pair        acc 0.6000 [0.3000, 0.9000]  ties 0.400  gap 0.4822  (n=5, 5 pairs)
+  gamma       mean 0.0000 sd 0.0000  mixture 0.000  decided 1.000
+  q(z|m)      max 0.3280  H 1.3526 vs uniform 1.3628  KL 0.0102

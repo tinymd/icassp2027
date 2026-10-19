@@ -1,0 +1,48 @@
+  determinism: cudnn deterministic=True benchmark=False cublas=:4096:8 warn_only=True torch 2.4.0+cu124 cuda 12.4
+  cache: {'requested': 0, 'cached': 21352, 'failed': 0}
+[dmpnn-stereo-recipe-do10-wd05-cdrop30 / bace] {'train': 1370, 'train_anchor': 292, 'train_ambiguous': 1078, 'val': 61, 'test': 82, 'diagnostic_groups': 7, 'diagnostic_molecules': 14, 'probe_masked': 0}  device=cuda:0
+  config missing: 67 of 222 `specified` training rows (x=0.30); the pool as a whole has 42 subsampled Z(flat) and 27 whose recorded configuration is not among the candidates they are fed
+  selectable from epoch 10 of 60, lr 0.001 -> 0.0001 over 60 epochs (cosine)
+  epoch   0  loss 0.6938  nll 0.6938  gamma nan  val 0.4643  ap 0.4186  |d|    nan  lam  1.000  decided nan  lr 1.00e-03  (1.1s)
+  epoch   1  loss 0.6874  nll 0.6874  gamma nan  val 0.5606  ap 0.4974  |d|    nan  lam  1.000  decided nan  lr 9.99e-04  (1.1s)
+  epoch   2  loss 0.6809  nll 0.6809  gamma nan  val 0.5942  ap 0.5597  |d|    nan  lam  1.000  decided nan  lr 9.97e-04  (1.3s)
+  epoch   3  loss 0.6560  nll 0.6560  gamma nan  val 0.6201  ap 0.5753  |d|    nan  lam  1.000  decided nan  lr 9.94e-04  (1.1s)
+  epoch   4  loss 0.6531  nll 0.6531  gamma nan  val 0.6591  ap 0.6197  |d|    nan  lam  1.000  decided nan  lr 9.90e-04  (1.1s)
+  epoch   5  loss 0.6349  nll 0.6349  gamma nan  val 0.7197  ap 0.7291  |d|    nan  lam  1.000  decided nan  lr 9.84e-04  (1.1s)
+  epoch   6  loss 0.6186  nll 0.6186  gamma nan  val 0.7392  ap 0.7535  |d|    nan  lam  1.000  decided nan  lr 9.77e-04  (1.1s)
+  epoch   7  loss 0.6041  nll 0.6041  gamma nan  val 0.7727  ap 0.7869  |d|    nan  lam  1.000  decided nan  lr 9.69e-04  (1.1s)
+  epoch   8  loss 0.6265  nll 0.6265  gamma nan  val 0.7089  ap 0.7194  |d|    nan  lam  1.000  decided nan  lr 9.60e-04  (1.1s)
+  epoch   9  loss 0.5890  nll 0.5890  gamma nan  val 0.7890  ap 0.7916  |d|    nan  lam  1.000  decided nan  lr 9.49e-04  *  (1.1s)
+  epoch  10  loss 0.5627  nll 0.5627  gamma nan  val 0.7695  ap 0.7641  |d|    nan  lam  1.000  decided nan  lr 9.38e-04  *  (1.1s)
+  epoch  11  loss 0.5518  nll 0.5518  gamma nan  val 0.7100  ap 0.6897  |d|    nan  lam  1.000  decided nan  lr 9.25e-04  (1.1s)
+  epoch  12  loss 0.5236  nll 0.5236  gamma nan  val 0.7868  ap 0.7638  |d|    nan  lam  1.000  decided nan  lr 9.11e-04  *  (1.1s)
+  epoch  13  loss 0.5111  nll 0.5111  gamma nan  val 0.7565  ap 0.7181  |d|    nan  lam  1.000  decided nan  lr 8.96e-04  (1.1s)
+  epoch  14  loss 0.4799  nll 0.4799  gamma nan  val 0.7554  ap 0.6905  |d|    nan  lam  1.000  decided nan  lr 8.81e-04  (1.1s)
+  epoch  15  loss 0.4625  nll 0.4625  gamma nan  val 0.7749  ap 0.7143  |d|    nan  lam  1.000  decided nan  lr 8.64e-04  (1.1s)
+  epoch  16  loss 0.4476  nll 0.4476  gamma nan  val 0.7760  ap 0.7004  |d|    nan  lam  1.000  decided nan  lr 8.46e-04  (1.1s)
+  epoch  17  loss 0.4364  nll 0.4364  gamma nan  val 0.8139  ap 0.7700  |d|    nan  lam  1.000  decided nan  lr 8.28e-04  *  (1.3s)
+  epoch  18  loss 0.4648  nll 0.4648  gamma nan  val 0.8117  ap 0.7731  |d|    nan  lam  1.000  decided nan  lr 8.09e-04  (1.1s)
+  epoch  19  loss 0.4302  nll 0.4302  gamma nan  val 0.8019  ap 0.7297  |d|    nan  lam  1.000  decided nan  lr 7.89e-04  (1.1s)
+  epoch  20  loss 0.4211  nll 0.4211  gamma nan  val 0.7846  ap 0.7009  |d|    nan  lam  1.000  decided nan  lr 7.68e-04  (1.1s)
+  epoch  21  loss 0.4080  nll 0.4080  gamma nan  val 0.7965  ap 0.7165  |d|    nan  lam  1.000  decided nan  lr 7.47e-04  (1.1s)
+  epoch  22  loss 0.4047  nll 0.4047  gamma nan  val 0.7911  ap 0.7099  |d|    nan  lam  1.000  decided nan  lr 7.25e-04  (1.1s)
+  epoch  23  loss 0.3878  nll 0.3878  gamma nan  val 0.7922  ap 0.6740  |d|    nan  lam  1.000  decided nan  lr 7.03e-04  (1.1s)
+  epoch  24  loss 0.3885  nll 0.3885  gamma nan  val 0.7900  ap 0.6771  |d|    nan  lam  1.000  decided nan  lr 6.80e-04  (1.1s)
+  epoch  25  loss 0.3708  nll 0.3708  gamma nan  val 0.7933  ap 0.7045  |d|    nan  lam  1.000  decided nan  lr 6.57e-04  (1.0s)
+  epoch  26  loss 0.3699  nll 0.3699  gamma nan  val 0.7911  ap 0.6825  |d|    nan  lam  1.000  decided nan  lr 6.33e-04  (1.0s)
+  epoch  27  loss 0.3726  nll 0.3726  gamma nan  val 0.7846  ap 0.6584  |d|    nan  lam  1.000  decided nan  lr 6.10e-04  (1.1s)
+  epoch  28  loss 0.3609  nll 0.3609  gamma nan  val 0.7771  ap 0.6421  |d|    nan  lam  1.000  decided nan  lr 5.86e-04  (1.1s)
+  epoch  29  loss 0.3511  nll 0.3511  gamma nan  val 0.7890  ap 0.6561  |d|    nan  lam  1.000  decided nan  lr 5.62e-04  (1.1s)
+  early stop at 29 (best 17, val 0.8139)
+dmpnn-stereo-recipe-do10-wd05-cdrop30 / bace / test
+  task[all       ] AUC 0.8593  AP 0.8204  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.8444  AP 0.4762  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8280  AP 0.8360  (1 scored, 0 skipped)
+  pair        acc 0.2000 [0.0000, 0.6000]  ties 0.000  gap 0.0886  (n=5, 5 pairs)
+  saved -> /data2/mendy/icassp2027/runs/bace/dmpnn-stereo-recipe-do10-wd05-cdrop30/seed20270914
+
+=== dmpnn-stereo-recipe-do10-wd05-cdrop30 / bace / seed 20270914: dmpnn-stereo-recipe-do10-wd05-cdrop30 / bace / test
+  task[all       ] AUC 0.8593  AP 0.8204  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.8444  AP 0.4762  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8280  AP 0.8360  (1 scored, 0 skipped)
+  pair        acc 0.2000 [0.0000, 0.6000]  ties 0.000  gap 0.0886  (n=5, 5 pairs)

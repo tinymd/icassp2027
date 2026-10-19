@@ -1,0 +1,2 @@
+# Standalone dependency for the public result figures (no training required).
+matplotlib==3.10.9

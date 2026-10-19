@@ -1,0 +1,20 @@
+  determinism: cudnn deterministic=True benchmark=False cublas=:4096:8 warn_only=True torch 2.4.0+cu124 cuda 12.4
+  [morgan-chiral-r3-2048morgan_rf/bace] 500/1513 (0 failed)
+  [morgan-chiral-r3-2048morgan_rf/bace] 1000/1513 (0 failed)
+  [morgan-chiral-r3-2048morgan_rf/bace] 1500/1513 (0 failed)
+  cache: {'requested': 1513, 'cached': 6893, 'failed': 0}
+[fp-rf / bace] {'train': 1370, 'train_anchor': 292, 'train_ambiguous': 1078, 'val': 61, 'test': 82, 'diagnostic_groups': 7, 'diagnostic_molecules': 14, 'probe_masked': 0}  device=cuda:0
+  fitting 1 forests on 1370 train rows (2048 bits)
+  val 0.8837
+fp-rf / bace / test
+  task[all       ] AUC 0.9224  AP 0.8859  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9556  AP 0.8667  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8998  AP 0.8893  (1 scored, 0 skipped)
+  pair        acc 0.6000 [0.2000, 1.0000]  ties 0.000  gap 0.0937  (n=5, 5 pairs)
+  saved -> /data2/mendy/icassp2027/runs/bace/fp-rf/seed20270913
+
+=== fp-rf / bace / seed 20270913: fp-rf / bace / test
+  task[all       ] AUC 0.9224  AP 0.8859  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9556  AP 0.8667  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8998  AP 0.8893  (1 scored, 0 skipped)
+  pair        acc 0.6000 [0.2000, 1.0000]  ties 0.000  gap 0.0937  (n=5, 5 pairs)

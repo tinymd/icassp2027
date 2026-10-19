@@ -1,0 +1,12 @@
+fp-rf-em-gb / bace / val
+  task[all       ] AUC 0.9167  AP 0.8858  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9000  AP 0.6389  (1 scored, 0 skipped)
+  task[specified ] AUC 0.9235  AP 0.9258  (1 scored, 0 skipped)
+
+fp-rf-em-gb / bace / test
+  task[all       ] AUC 0.9321  AP 0.9051  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9778  AP 0.9167  (1 scored, 0 skipped)
+  task[specified ] AUC 0.9086  AP 0.9058  (1 scored, 0 skipped)
+  pair        acc 0.7000 [0.3000, 1.0000]  ties 0.200  gap 0.1933  (n=5, 5 pairs)
+  gamma       mean nan sd nan  mixture 0.000  decided 0.000
+  q(z|m)      max 0.3017  H 1.3628 vs uniform 1.3628  KL 0.0000

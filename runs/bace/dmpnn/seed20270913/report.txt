@@ -1,0 +1,10 @@
+dmpnn / bace / val
+  task[all       ] AUC 0.8615  AP 0.8441  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.9333  AP 0.8056  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8435  AP 0.8630  (1 scored, 0 skipped)
+
+dmpnn / bace / test
+  task[all       ] AUC 0.8801  AP 0.8562  (1 scored, 0 skipped)
+  task[achiral   ] AUC 0.8000  AP 0.5694  (1 scored, 0 skipped)
+  task[specified ] AUC 0.8715  AP 0.8787  (1 scored, 0 skipped)
+  pair        acc 0.5000 [0.5000, 0.5000]  ties 1.000  gap 0.0000  (n=5, 5 pairs)
